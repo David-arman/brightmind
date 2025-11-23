@@ -1,0 +1,2 @@
+# brightmind
+Ed-tech website
